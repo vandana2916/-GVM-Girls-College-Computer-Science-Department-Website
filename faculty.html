@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Faculty - GVM CS Department</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/  aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="CSE-GVM.css">
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+  const cards = document.querySelectorAll(".faculty-card");
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = 1;
+        entry.target.style.transform = "translateY(0)";
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  cards.forEach(card => {
+    card.style.opacity = 0;
+    card.style.transform = "translateY(30px)";
+    observer.observe(card);
+  });
+});
+
+  </script>
+</head>
+<body>
+    <header>
+         <div class="container border">
+            <img src="C:\Users\vanda\Downloads\GVM-logo.jpg"  alt="GVM CSE logo" class="logo">
+            <h1>Computer Science Department</h1>
+            <h2>GVM Girls College,Sonipat, Haryana-131001</h2>    
+        </div>
+        </header>
+    
+
+    <nav>
+        <ul>
+            <li><a href="CSE-GVM.index.html">Home</a></li>
+              <li class="dropdown-parent">
+      <a href="about.html">About Us<i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="vision&mission.html">Vision & Mission</a></li>
+        <li><a href="govering-body.html">Governing body's</a></li>
+        <li><a href="president-message.html">President's Message</a></li>
+        <li><a href="principal-message.html">Principal's Message</a></li>
+      </ul>
+            
+             <li><a href="faculty.html">Faculty</a></li>
+               
+            <li><a href="courses.html">Courses</a></li>
+               
+            <li class="dropdown-parent">
+                <a href="Academics.html">Academics<i class="fa-solid fa-caret-down"></i></a>
+                <ul class="dropdown-menu">
+                      <li><a href="Teaching-staff.html">Addmission</a></li>
+                </ul>
+            </li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    
+  <main class="container">
+    <section class="faculty-section">
+      <h1>Meet Our Faculty</h1>
+      <div class="faculty-grid">
+        
+        <div class="faculty-card">
+          <img src="C:\Users\vanda\Downloads\Dr.-Mrs.-Manjula-Spah-img.jpg" alt="Faculty 1" />
+          <h3>Dr. Manjula spah</h3>
+          <p>Principal</p>
+          <p>Ph.D.</Ph></p>
+        </div>
+
+        <div class="faculty-card">
+          <img src="C:\Users\vanda\Downloads\NEELAM-PRUTHI-img.jpg" alt="Faculty 2" />
+          <h3>Dr. Neelam Purthi</h3>
+          <p>Medical Officer</p>
+          <p>MBBS.</p>
+        </div>
+
+         <div class="faculty-card">
+          <img src="C:\Users\vanda\OneDrive\Pictures\Camera Roll\gvm-college-.jpg" alt="Faculty 1"/>
+          <h3>Mr.Rakesh Juneja</h3>
+          <p>HOD Computer Sci</p>
+          <p>Assistant Professor</Ph></p>
+        </div>
+
+        <div class="faculty-card">
+          <img src="C:\Users\vanda\OneDrive\Pictures\Camera Roll\gvm-college-1.jpg" alt="Faculty 1"/>
+          <h3>Ms. Meenu Sukhija</h3>
+          <p>Assistant Professor</p>
+        </div>
+
+        <div class="faculty-card">
+          <img src="C:\Users\vanda\Downloads\Meetu-img.jpg" alt="Faculty 3" />
+          <h3>Ms. Meetu Manocha</h3>
+          <p>Associate Professor</p>
+          <p>M.Sc.(Maths)</p>
+        </div>
+
+         <div class="faculty-card">
+          <img src="C:\Users\vanda\Downloads\Babita-Pic.jpg" alt="Faculty 3" />
+          <h3>Ms. Babita</h3>
+          <p>Assistant Professor</p>
+          <p>B.A., M.A.(Eng.), NET.</p>
+          
+        </div>
+
+         <div class="faculty-card">
+          <img src="images/faculty3.jpg" alt="Faculty 3" />
+          <h3>Ms.parul</h3>
+          <p>Assistant Professor</p>
+        </div>
+
+         <div class="faculty-card">
+          <img src="images/faculty3.jpg" alt="Faculty 3" />
+          <h3>Dr.Monika Nirwal</h3>
+          <p>Assistant Professor</p>
+        </div>
+
+         <div class="faculty-card">
+          <img src="C:\Users\vanda\OneDrive\Pictures\Camera Roll\gvm-college-2.jpg" alt="Faculty 3" />
+          <h3>Ms.preeti</h3>
+          <p>Assistant Professor</p>
+        </div>
+
+         <div class="faculty-card">
+          <img src="images/faculty3.jpg" alt="Faculty 3" />
+          <h3>Ms.Anshu</h3>
+          <p>Assistant Professor</p>
+        </div>
+
+        <div class="faculty-card">
+          <img src="images/faculty3.jpg" alt="Faculty 3" />
+          <h3>Ms.Ritu</h3>
+          <p>Assistant Professor</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+     <div class="footer-content">
+
+        <div class="footer-section">
+            <ul>
+                <h3>Usefull Links</h3><br>
+                 <a>Home</a><br>
+                 <a>About department</a><br>
+                 <a>Class Rooms</a><br>
+                 <a>Computer Labs</a--><br>
+                 <a>Courses</a><br>
+                 <a>Contact Us </a>
+            </ul>
+            </div>
+  
+            <div class="footer-section">
+            <ul>
+                 <a>Online Payment</a><br>
+                 <a>Women Cell</a><br>
+                 <a>Workshops</a><br>
+                 <a>Faculty</a><br>
+                 <a>Session</a><br>
+            </ul>
+            </div>
+
+            <div class="footer-section">
+            <ul>
+                <h3>Contact Us</h3><br>
+                 <i class="fa-solid fa-location-dot"></i><br>
+                 <a>Murthal Rd, Sonipat, Haryana 131001</a><br>
+                 <i class="fa-solid fa-headphones-simple"></i><br>
+                 <a>0130 – 2234193,2234963</a><br>
+                 <i class="fa-solid fa-phone"></i><br>
+                 <a>+91-9996089500</a><br>
+                 <i class="fa-solid fa-envelope"></i><br>
+                 <a>gvmgc@yahoo.com</a><br>
+                 
+            </ul>
+            </div> 
+            </div>
+            
+        
+        <div class="footer-bottom">
+        <p>&copy; 2025 GVM Girls College,Computer Science Department |
+            Designed by students
+        </p>
+        </div>
+    </footer>
+</body>
+</html>

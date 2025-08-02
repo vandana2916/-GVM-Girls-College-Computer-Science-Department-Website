@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="CSE-GVM.css">
+
+  <script>
+  function showContent(section) {
+    const container = document.getElementById('content-display');
+
+    if (section === 'guidelines') {
+      container.innerHTML = `
+        <div style="text-align: center;">
+          <h2>Admission Guidelines</h2>
+          <ul style="text-align: left; display: inline-block;">
+            <li>Aadhar no. & Bank a/c no is <strong>Mandatory</strong>.</li>
+            <li>Photograph & scanned signatures are <strong>Mandatory</strong>.</li>
+            <li>Mode of payment may be online/ATM card/Debit card/Net banking etc.</li>
+            <li>Documents needed: Photograph, 10th & 12th marksheets, Aadhar, Caste Certificate, Bank details etc.</li>
+            <li>Forms may be filled at college or online.</li>
+            <li>Final confirmation via SMS.</li>
+          </ul>
+        </div>
+      `;
+    }
+
+    else if (section === 'eligibility') {
+  container.innerHTML = `
+    <div style="text-align: center;">
+      <h2>Eligibility Criteria</h2>
+      <p style="text-align: left; display: inline-block;">1. B.A. /B.Sc. /B.Com. /B.Sc. (Home Sc.) – Candidates must have at least 33% for B.A. and 40% for B.Com. SEM-1.</p>
+      <p style="text-align: left; display: inline-block;">2. Senior Secondary Certificate from HBSE or equivalent / Diploma / 3-year vocational diploma.</p>
+      <p><strong>Note:</strong></p>
+      <ul style="text-align: left; display: inline-block;">
+        <li>Non-medical B.Sc. must have passed with English, Physics, Math & Chemistry.</li>
+        <li>Medical group must have Biology instead of Math.</li>
+        <li>If English not passed, supplementary allowed under new university scheme.</li>
+        <li>Student with compartment may not be allowed admission.</li>
+        <li>Promotion requires 75% attendance, good character, and active semester participation.</li>
+      </ul>
+    </div>
+  `;
+}
+
+    else if (section === 'fees') {
+      container.innerHTML = `
+        <div style="text-align: center;">
+          <h2>Fees Structure (2025-26)</h2>
+          <ul style="text-align: left; display: inline-block;">
+            <li><strong>BCA</strong>: ₹37,060 (1st Year), ₹34,060 (2nd Year), ₹35,000 (3rd Year)</li>
+            <li><strong>B.Sc. Computer Science</strong>: ₹24,060 (1st Year), ₹21,050 (2nd Year), ₹22,800 (3rd Year)</li>
+          </ul>
+        </div>
+      `;
+    }
+  }
+</script>
+
+
+</head>
+<body>
+    <header>
+         <div class="container border">
+            <img src="C:\Users\vanda\Downloads\GVM-logo.jpg"  alt="GVM CSE logo" class="logo">
+            <h1>Computer Science Department</h1>
+            <h2>GVM Girls College,Sonipat, Haryana-131001</h2>    
+        </div>
+        </header>
+    
+
+    <nav>
+        <ul>
+            <li><a href="CSE-GVM.index.html">Home</a></li>
+              <li class="dropdown-parent">
+      <a href="about.html">About Us<i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="vision&mission.html">Vision & Mission</a></li>
+        <li><a href="govering-body.html">Governing body's</a></li>
+        <li><a href="president-message.html">President's Message</a></li>
+        <li><a href="principal-message.html">Principal's Message</a></li>
+      </ul>
+            <li><a href="faculty.html">Faculty</a></li>
+                
+               <li><a href="courses.html">Courses</a></li>
+               
+            <li class="dropdown-parent">
+                <a href="Academics.html">Academics<i class="fa-solid fa-caret-down"></i></a>
+                <ul class="dropdown-menu">
+                      <li><a href="addmission.html">Addmission</a></li>     
+                </ul>
+            </li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="admission-main">
+  <h1 class="admission-heading">Admission</h1>
+
+  <div class="admission-cards">
+    <div class="admission-card fade-in">
+      <img src="C:\Users\vanda\Downloads\admission-guid.jpg" alt="Admission Guidelines">
+      <h3>Admission Guidelines</h3>
+      <button onclick="showContent('guidelines')">Click here</button>
+    </div>
+
+    <div class="admission-card fade-in">
+      <img src="C:\Users\vanda\Downloads\eligibal.jpg" alt="Eligibility Criteria">
+      <h3>Eligibility Criteria</h3>
+      <button onclick="showContent('eligibility')">Click here</button>
+    </div>
+
+    <div class="admission-card fade-in">
+      <img src="C:\Users\vanda\Downloads\fees.jpg" alt="Fees Structure">
+      <h3>Fees Structure</h3>
+      <button onclick="showContent('fees')">Click here</button>
+    </div>
+  </div>
+
+  <div id="content-display" class="content-box"></div>
+</main>
+
+
+    <footer>
+         <div class="footer-content">
+
+        <div class="footer-section">
+            <ul>
+                <h3>Usefull Links</h3><br>
+                 <a>Home</a><br>
+                 <a>About department</a><br>
+                 <a>Class Rooms</a><br>
+                 <a>Computer Labs</a><br>
+                 <a>Courses</a><br>
+                 <a>Contact Us </a>
+            </ul>
+            </div>
+  
+            <div class="footer-section">
+            <ul><br><br><br>
+                 <a>Online Payment</a><br>
+                 <a>Women Cell</a><br>
+                 <a>Workshops</a><br>
+                 <a>Faculty</a><br>
+                 <a>Session</a>
+            </ul>
+            </div>
+
+            <div class="footer-section">
+            <ul>
+                <h3>Contact Us</h3><br>
+                 <i class="fa-solid fa-location-dot"></i><br>
+                 <a>Murthal Rd, Sonipat, Haryana 131001</a><br>
+                 <i class="fa-solid fa-headphones-simple"></i><br>
+                 <a>0130 – 2234193,2234963</a><br>
+                 <i class="fa-solid fa-phone"></i><br>
+                 <a>+91-9996089500</a><br>
+                 <i class="fa-solid fa-envelope"></i><br>
+                 <a>gvmgc@yahoo.com</a>
+                 
+            </ul>
+            </div> 
+            </div>
+            
+        
+        <div class="footer-bottom">
+        <p>&copy; 2025 GVM Girls College,Computer Science Department |
+            Designed by students
+        </p>
+        </div>
+    </footer>
+</body>
+</html>
+        
